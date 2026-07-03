@@ -44,8 +44,9 @@ export default function Hero({ onApplyClick }: HeroProps) {
            data-aos="fade-right"
            data-aos-delay="300"
            className="text-5xl font-extrabold leading-tight text-blue-950 md:text-5xl lg:text-5xl">
-            S.R. INTERNATIONAL
+            S.R.
             <br />
+             INTERNATIONAL
             SCHOOL
           </h1>
 
