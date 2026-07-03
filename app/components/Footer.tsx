@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -55,38 +56,49 @@ export default function Footer() {
             <p>🕘 Mon - Sat : 8:00 AM - 4:00 PM</p>
           </div>
         </div>
+{/* Social */}
+<div>
+  <h3 className="mb-5 text-xl font-bold text-yellow-400">
+    Follow Us
+  </h3>
 
-        {/* Social */}
-        <div>
-          <h3 className="mb-5 text-xl font-bold text-yellow-400">
-            Follow Us
-          </h3>
+  <div className="flex gap-4">
 
-          <div className="flex gap-4">
+    {/* Facebook */}
+    <a
+      href="https://facebook.com/YourPageName"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-blue-700 text-xl transition hover:bg-yellow-400 hover:scale-110"
+    >
+      <FaFacebookF />
+    </a>
 
-            <a
-              href="#"
-              className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-xl transition hover:bg-yellow-400"
-            >
-              👍
-            </a>
+    {/* Instagram */}
+    <a
+      href="https://instagram.com/YourUsername"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-pink-600 text-xl transition hover:bg-yellow-400 hover:scale-110"
+    >
+      <FaInstagram />
+    </a>
 
-            <a
-              href="#"
-              className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-xl transition hover:bg-yellow-400"
-            >
-              📸
-            </a>
+    {/* YouTube */}
+    <a
+      href="https://youtube.com/@YourChannel"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-red-600 text-xl transition hover:bg-yellow-400 hover:scale-110"
+    >
+      <FaYoutube />
+    </a>
 
-            <a
-              href="#"
-              className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-xl transition hover:bg-yellow-400"
-            >
-              ▶️
-            </a>
-
-          </div>
-        </div>
+  </div>
+</div>
+     
+          
+        
 
       </div>
 

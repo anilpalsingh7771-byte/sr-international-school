@@ -35,29 +35,35 @@ export default function Hero({ onApplyClick }: HeroProps) {
         className="max-w-xl">
  <br />
           {/* Welcome */}
-          <p className="mb-5 text-4xl font-extrabold uppercase tracking-[2px] text-yellow-500 md:text-4.1xl lg:text-4.1xl">
+          <p className="mb-5 text-3xl font-extrabold uppercase tracking-[px] text-yellow-500 md:text-3xl lg:text-4.1xl">
   Welcome To
 </p>
- <br />
+ 
           {/* Heading */}
           <h1
            data-aos="fade-right"
            data-aos-delay="300"
-           className="text-5xl font-extrabold leading-tight text-blue-950 md:text-5xl lg:text-5xl">
+           className="text-8xl font-extrabold leading-tight text-red-950 md:text-7xl lg:text-8xl">
             S.R.
-            <br />
-             INTERNATIONAL
-            SCHOOL
+          </h1>
+           {/* Heading */}
+          <h1
+           data-aos="fade-right"
+           data-aos-delay="300"
+           className="text-5xl font-extrabold leading-tight text-red-900 md:text-5xl lg:text-5xl">
+            International School
+            
           </h1>
 
              {/* Tagline */}
              < h2
              data-aos="fade-right"
              data-aos-delay="500"
-             className="mt-5 text-2.6xl font-semibold text-gray-900 md:text-3xl">
-              Excellence in Education,
-              <br />
-              Building Futures.
+             className=" text-2xl font-semibold text-grey-600 md:text-2xl">
+            An English Medium Co-Educational School 
+            <br/>
+            Based on C.B.S.E Curriculum
+              
              </ h2>
 
           {/* Description */}
